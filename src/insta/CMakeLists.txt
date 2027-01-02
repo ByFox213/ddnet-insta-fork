@@ -303,3 +303,8 @@ function(insta_patch_server)
     list(APPEND ENGINE_SERVER_WITHOUT_MAIN ${INSTA_ENGINE_SERVER})
     set(ENGINE_SERVER_WITHOUT_MAIN ${ENGINE_SERVER_WITHOUT_MAIN} PARENT_SCOPE)
 endfunction()
+
+function(insta_patch_tests)
+    file(GLOB INSTA_TESTS CONFIGURE_DEPENDS "src/insta/test/*.cpp")
+    set(TESTS ${TESTS} ${INSTA_TESTS} PARENT_SCOPE)
+endfunction()

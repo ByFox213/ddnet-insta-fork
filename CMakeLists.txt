@@ -3531,6 +3531,7 @@ if((GTEST_FOUND OR DOWNLOAD_GTEST) AND SERVER)
     windows_test.cpp
     # tidy-alphabetical-end
   )
+  insta_patch_tests()
   set(TESTS_EXTRA
     # tidy-alphabetical-start
     src/engine/client/blocklist_driver.cpp
